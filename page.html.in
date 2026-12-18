@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; font-src data:; img-src data:; base-uri 'none'; form-action 'none'">
+<title>Leeds open data JSON explorer for Data Mill North</title>
+<meta name="description" content="Trace a Data Mill North query through three council datasets, inspect 16 JSON fields and build an Apify request in Python or curl. Works offline.">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Leeds open data JSON explorer","applicationCategory":"DeveloperApplication","operatingSystem":"Any modern browser","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"about":{"@type":"SoftwareApplication","name":"Leeds Open Data Scraper","url":"https://apify.com/benthepythondev/leeds-open-data-scraper"}}</script>
+<style>@STYLE@</style>
+</head>
+<body>
+<header><div class="wrap bar">
+<div class="brand"><svg width="32" height="32" viewBox="0 0 32 32" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 4H5v24h7M20 4h7v24h-7M10 11h12M10 16h8M10 21h10"/></svg>Data Mill North <span>/</span> <span>Offline sample</span></div>
+<a href="https://apify.com/benthepythondev/leeds-open-data-scraper">Open on Apify</a>
+</div></header>
+<main class="wrap">
+<h1>Leeds open data explorer</h1>
+<p>Test a filter on three council datasets, then build your API request.</p>
+<div class="workspace">
+<section>
+<div class="bar"><h2>Filter the catalogue</h2><button id="reset">Reset</button></div>
+<div class="inputs">
+<label>Query<input type="search" id="query" placeholder="Try election or Northing" autocomplete="off"></label>
+<label>Max results<input id="limit" type="number" step="1" inputmode="numeric" aria-describedby="hint"></label>
+</div>
+<p class="small" id="hint">The Actor filters the source response first, then applies the limit.</p>
+<div id="status" role="status"></div>
+<div id="list"></div>
+<p class="small" id="why"></p>
+<div class="bar output"><h2>API request</h2><button id="copy" class="primary">Copy JSON</button></div>
+<div class="switch" id="languages" role="group" aria-label="Request format">
+<button aria-pressed="true">JSON</button><button aria-pressed="false">Python</button><button aria-pressed="false">curl</button>
+</div>
+<pre id="snippet" tabindex="0" aria-label="Request preview"></pre>
+<div role="status" id="feedback"></div>
+<p id="setup" class="small"></p>
+</section>
+<section class="inspect">
+<div class="bar"><h2 id="inspector" tabindex="-1">Output inspector</h2><button id="save">Save row JSON</button></div>
+<a class="back" href="#query">Back to filter</a>
+<h3 id="selected"></h3>
+<p id="publisher"></p>
+<div class="switch" role="group" aria-label="Output view" id="views">
+<button aria-pressed="true">Field map</button><button aria-pressed="false">Row JSON</button><button aria-pressed="false">Schemas</button>
+</div>
+<div id="map">
+<p class="small">Select a field to see its source path and type.</p>
+<div id="fields"></div>
+</div>
+<pre id="raw" tabindex="0" hidden></pre>
+<div id="schemas" hidden>
+<label>Schema<select id="schema"><option value="row">Row profile (local)</option><option value="input">Actor input</option><option value="dataset">Dataset view</option><option value="output">Actor output</option></select></label>
+<pre id="definition" tabindex="0"></pre>
+</div>
+</section>
+</div>
+<footer>Sample captured 18 December 2026 from <a href="https://datamillnorth.org/">Data Mill North</a>. Contains public sector information from Leeds and Sheffield City Councils licensed under the <a href="https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/">Open Government Licence v3.0</a>. Actor build 1.0.2.</footer>
+</main>
+<script>const data = @DATA@;
+@CODE@</script>
+</body></html>

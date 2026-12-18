@@ -1,0 +1,23 @@
+[
+  {
+    "name": "20jwj",
+    "title": "Local election results",
+    "notes": "This dataset provides information on local elections in Leeds. You can find details of candidates, the parties they represent, and the number of votes they received. Please note There were no local elections held in Leeds in 2009, 2013, 2017, 2020 and 2025",
+    "description": "",
+    "id": "20jwj"
+  },
+  {
+    "name": "emd0m",
+    "title": "Council spend over £250",
+    "notes": "The government recommends that local authorities publish expenditure over £500 and all expenditure made on purchasing cards. As of January 2014 and in line with our commitment to openness and transparency we will now be publishing ALL transactions (note; areas may be redacted as they may be commercially sensitive or there may be data protection issues). Local Government Transparency Code 2015 This is a key dataset which the government wants local authorities to publish. https://www.gov.uk/government/publications/local-government-transparency-code-2015",
+    "description": "",
+    "id": "emd0m"
+  },
+  {
+    "name": "2j7nj",
+    "title": "Litter bin locations",
+    "notes": "Litter bin locations showing council bin id number and Easting and Northing.",
+    "description": "",
+    "id": "2j7nj"
+  }
+]
